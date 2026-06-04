@@ -1,0 +1,104 @@
+.logo {
+    
+}
+.logo img{
+    width: 10vw;
+}
+nav{
+display: flex;
+align-items: center;
+justify-content:space-around;
+font-family:"sagoe UI" ;
+}
+.right ul{
+display: flex;
+}
+.right ul li{
+list-style: none;
+padding: 22px 22px;
+display: flex;
+align-items: center;
+cursor: pointer;
+}
+.right ul li img{
+height: 5vh;
+width: 5vw;
+}
+.first{
+display: flex;
+flex-direction:column ;  
+justify-content: center;
+align-items: center;
+gap: 30px;
+margin: 10px;
+font-family:sans-serif;
+
+}
+section span img{
+width: 40px;
+margin: 0 0px;
+}
+section div img{
+width: 50px;
+margin: 0 0px;
+margin: 0 10px;
+}
+.jiya{
+
+text-align: center;
+width: 90cap;
+}
+.first span{
+font-size: 40px;
+}
+#btn{
+  background-color: #60d2ce; 
+border-radius: 5px;
+padding: 9px 9px;
+color: white;
+border-color:white ;
+/* margin: ; */
+}
+.btn1{
+  background-color: #60d2ce; 
+border-radius: 5px;
+padding: 5px 5px;
+color: white;
+border-color:white ;
+/* margin:22px 22px; */
+
+}
+.btn2{
+  background-color: #4fe689; 
+border-radius: 5px;
+padding: 5px 5px;
+color: white;
+border-color:white ;
+/* margin:22px 22px; */
+}
+.flex{
+display: flex;
+}
+.small{
+font-size: 12px;
+}
+.second{
+display: flex;
+align-items: center;
+flex-direction: column;
+/* background-color: #83c5e2; */
+}
+.first1{
+  display: grid;
+  grid-template-columns:auto auto auto ;
+gap: 100px;
+margin: 22px 22px;
+}
+footer{
+  background-color: black;
+  color: white;
+  padding: 21px 21px;
+  width: 1500px;
+display: flex;
+  justify-content: center;
+}
